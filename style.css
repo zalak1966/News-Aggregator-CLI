@@ -1,0 +1,143 @@
+
+/* Main website background */
+.stApp {
+    background-color: #F7EFEA;
+    color: #35232A;
+}
+
+/* Main headings */
+h1 {
+    color: #5B2333;
+    font-weight: 800;
+}
+
+h2, h3 {
+    color: #713447;
+}
+
+/* General text */
+p, label, .stMarkdown {
+    color: #49353C;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #5B2333;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] p {
+    color: #FFFFFF;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #E8D6D5;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #805866;
+}
+
+[data-testid="stMetricValue"] {
+    color: #5B2333;
+}
+
+/* News article cards */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    padding: 16px;
+    border: 1px solid #E8D6D5;
+}
+
+/* Buttons */
+.stButton button {
+    background-color: #8E3B50;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.stButton button:hover {
+    background-color: #5B2333;
+    color: #FFFFFF;
+    border: none;
+}
+
+/* Input fields */
+.stTextInput input,
+.stDateInput input {
+    background-color: #FFFFFF;
+    color: #35232A;
+    border: 1px solid #D8BFC3;
+    border-radius: 8px;
+}
+
+/* Dropdown */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #FFFFFF;
+    color: #35232A;
+}
+
+/* Links */
+a {
+    color: #8E3B50 !important;
+    font-weight: 600;
+}
+
+/* Dividers */
+hr {
+    border-color: #E5CFD0;
+}
+
+/* Download buttons */
+.stDownloadButton button {
+    background-color: #5B2333;
+    color: #FFFFFF;
+    border-radius: 9px;
+}
+
+.stDownloadButton button:hover {
+    background-color: #8E3B50;
+    color: #FFFFFF;
+}
+
+/* Footer */
+footer {
+    visibility: hidden;
+}
+
+/* Fix Download Button Text Visibility */
+.stDownloadButton button,
+[data-testid="stDownloadButton"] button {
+    background-color: #5B2333 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #5B2333 !important;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+/* Make button text white */
+.stDownloadButton button p,
+.stDownloadButton button span,
+[data-testid="stDownloadButton"] button p,
+[data-testid="stDownloadButton"] button span {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Hover effect */
+.stDownloadButton button:hover,
+[data-testid="stDownloadButton"] button:hover {
+    background-color: #8E3B50 !important;
+    border-color: #8E3B50 !important;
+    color: #FFFFFF !important;
+}
